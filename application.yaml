@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
       - name: webcon
-        image: ramasamy123/dozecafe:v1
+        image: ramasamy123/wavecafe:v1
         imagePullPolicy: Always
 
         ports:
